@@ -1,1 +1,2 @@
-<img width="1311" alt="Screenshot 2024-11-03 at 2 49 12 PM" src="https://github.com/user-attachments/assets/c0e93b55-8ae6-4674-b16c-8a245058aad3">
+
+<a href="https://giovannacampoli.myportfolio.com/"><img src="https://github.com/user-attachments/assets/a43f3fce-cc90-41c1-ba08-b5b119981cda" alt="Giovanna Campoli Portfolio" style="width:42px;height:42px;"></a>
